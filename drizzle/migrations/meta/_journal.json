@@ -1,0 +1,48 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1793577525957,
+      "tag": "0000_qfs_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1793915625025,
+      "tag": "0001_grant_admin_to_owner_email",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1794227068846,
+      "tag": "0002_lesson_slide_deck",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796154394890,
+      "tag": "0003_harden_has_role_and_lesson_files",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796154748541,
+      "tag": "0004_slide_downloads_log",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796280847181,
+      "tag": "0005_tighten_settings_and_lesson_files",
+      "breakpoints": true
+    }
+  ]
+}
